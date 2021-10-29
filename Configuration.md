@@ -24,7 +24,7 @@ Add the following to your configuration file in the appropriate place. The follo
 <th>Explanation</th>
 </thead>
 <tr>
-<td><code>refresnTime</code></td>
+<td><code>refreshTime</code></td>
 <td align="center"><code>int</code></td>
 <td align="center"><code>15</code></td>
 <td>An interval (in seconds) in which your device will refresh with Thermobit. Must be <code>15</code> or more.</td>
