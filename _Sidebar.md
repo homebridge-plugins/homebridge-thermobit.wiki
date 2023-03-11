@@ -3,7 +3,6 @@
 * [[Configuration]]
 * [[Beta Version]]
 * [[Node Version]]
-* [[Uninstallation]]
 
 **Help/About**
 * [[Common Errors]]
